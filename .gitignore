@@ -9,3 +9,6 @@ my video creation/
 .mcp.json
 .env*
 *.log
+
+.vercel
+.env*

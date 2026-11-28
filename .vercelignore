@@ -1,0 +1,9 @@
+# keep private files off Vercel (same as .gitignore)
+node_modules
+dist
+Tanvir's CV*
+my images/
+my video creation/
+.mcp.json
+.env*
+*.log
