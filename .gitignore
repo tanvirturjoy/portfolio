@@ -1,0 +1,11 @@
+# build output and installed libraries
+node_modules
+dist
+
+# private: never upload
+Tanvir's CV*
+my images/
+my video creation/
+.mcp.json
+.env*
+*.log
